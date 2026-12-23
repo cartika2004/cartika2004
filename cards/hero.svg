@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
-<title id="t">Cartika Sabrina Khairunisa, Front-End Developer</title><desc id="d">White card with red racing stripes and the number 11.</desc>
+<title id="t">Cartika Sabrina Khairunisa, Front-End Developer</title><desc id="d">White card with three red stripes.</desc>
 <style>.a,.b,.c{animation:in .9s cubic-bezier(.2,.8,.2,1) both}.b{animation-delay:.12s}.c{animation-delay:.24s}@keyframes in{from{transform:translateX(480px)}to{transform:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="k"><rect width="1000" height="340" rx="24"/></clipPath></defs>
 <g clip-path="url(#k)"><rect width="1000" height="340" fill="#fff"/>
 <path d="M700 0H1000V340H513Z" fill="#f6f6f8"/>
-<path class="a" d="M615 226H1075L1050 272H590Z" fill="#e10600"/><path class="b" d="M649 284H1049L1040 300H640Z" fill="#e10600"/><path class="c" d="M703 312H1043L1040 318H700Z" fill="#e10600"/>
-<text x="905" y="206" text-anchor="end" font-family="'Titillium Web','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="200" font-weight="900" font-style="italic" letter-spacing="-10" fill="#15151e">11</text>
+<path class="a" d="M646 118H1106L1072 180H612Z" fill="#e10600"/><path class="b" d="M651 196H1081L1070 216H640Z" fill="#e10600"/><path class="c" d="M680 232H1080L1076 239H676Z" fill="#e10600"/>
 <g font-family="'Titillium Web','Helvetica Neue',Helvetica,Arial,sans-serif"><path class="" d="M65 60H87L78 76H56Z" fill="#e10600"/><text x="98" y="74" font-size="16" font-weight="700" letter-spacing="2.5" fill="#e10600">JAKARTA, INDONESIA</text>
 <text x="54" y="142" font-size="56" font-weight="300" fill="#15151e">CARTIKA</text>
 <text x="52" y="208" font-size="74" font-weight="900" font-style="italic" fill="#15151e">SABRINA</text>
