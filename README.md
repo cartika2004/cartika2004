@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://portofolio-car.vercel.app/"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/cartikasabrinakhairunisa/"><b>LinkedIn</b></a> ·
+  <a href="https://www.instagram.com/hey.cartika/"><b>Instagram</b></a> ·
   <a href="https://lazulab.com"><b>Lazulab</b></a> ·
   <a href="mailto:cartika2004@gmail.com"><b>Email</b></a>
 </p>
@@ -35,7 +36,6 @@ Hi, I'm Cartika. I spent 16 months building React and Vue features for internal 
 
 ```ts
 const cartika = {
-  number: 11,
   base: "Jakarta, Indonesia",
   role: "Front-End Developer",
   now: "Co-Founder & Operations Director at PT Lazulab Teknologi Digital",
