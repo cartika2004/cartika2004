@@ -1,25 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="t d">
-<title id="t">Cartika Sabrina Khairunisa, Front-End Developer</title><desc id="d">Formula-style hero card with start lights and a race car numbered 11.</desc>
-<style>.l{animation:l 7s linear infinite}@keyframes l{0%,3%{opacity:.14}6%,62%{opacity:1}65%,100%{opacity:.14}}.w{animation:w .5s linear infinite}@keyframes w{to{transform:rotate(-360deg)}}.car{animation:c 1.1s ease-in-out infinite alternate}@keyframes c{from{transform:translateX(0)}to{transform:translateX(-7px)}}.s{animation:s 2s linear infinite}@keyframes s{from{transform:translateX(-440px);opacity:0}30%{opacity:.8}to{transform:translateX(60px);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="1000" height="360" rx="28" fill="#15151e"/>
-<clipPath id="k"><rect width="1000" height="360" rx="28"/></clipPath><g clip-path="url(#k)">
-<path d="M-10 0H34L4 360H-50Z" fill="#e10600"/>
-<path d="M500 338H1000V342H500Z" fill="#2c2c3a"/><rect class="s" style="animation-delay:-0.00s;animation-duration:1.6s" x="960" y="230" width="120" height="3" rx="1.5" fill="#e10600"/><rect class="s" style="animation-delay:-0.37s;animation-duration:2.1s" x="960" y="252" width="70" height="3" rx="1.5" fill="#5b5b6b"/><rect class="s" style="animation-delay:-0.74s;animation-duration:2.6s" x="960" y="276" width="150" height="3" rx="1.5" fill="#5b5b6b"/><rect class="s" style="animation-delay:-1.11s;animation-duration:1.6s" x="960" y="294" width="90" height="3" rx="1.5" fill="#e10600"/><rect class="s" style="animation-delay:-1.48s;animation-duration:2.1s" x="960" y="218" width="60" height="3" rx="1.5" fill="#5b5b6b"/><g class="car"><g transform="translate(560,236)">
-<path d="M8 62 L70 48 L150 40 L176 20 L214 18 L232 38 L300 42 L330 58 L330 74 L40 76 Z" fill="#f4f4f6"/>
-<path d="M150 40 L176 20 L214 18 L232 38 Z" fill="#23232f"/>
-<path d="M176 20 Q196 4 216 18" fill="none" stroke="#f4f4f6" stroke-width="5"/>
-<path d="M232 38 L300 42 L318 52 L236 58 Z" fill="#e10600"/>
-<path d="M0 70 L52 64 L52 76 L0 78 Z" fill="#e10600"/><path d="M300 42 L322 6 L334 6 L330 58 Z" fill="#e10600"/>
-<rect x="306" y="0" width="44" height="10" rx="3" fill="#e10600"/>
-<text x="112" y="66" font-size="22" font-weight="900" font-style="italic" fill="#e10600" font-family="Helvetica,Arial,sans-serif">11</text>
-<g fill="#0b0b11" stroke="#3a3a4a" stroke-width="5"><circle cx="86" cy="76" r="24"/><circle cx="278" cy="74" r="27"/></g>
-<g class="w" style="transform-origin:86px 76px"><path d="M86 60V92M70 76H102" stroke="#8b8b9b" stroke-width="3"/></g>
-<g class="w" style="transform-origin:278px 74px"><path d="M278 56V92M260 74H296" stroke="#8b8b9b" stroke-width="3"/></g>
-</g></g><g transform="translate(726,44)"><rect width="38" height="38" rx="10" fill="#0b0b11" stroke="#2c2c3a"/><circle class="l" style="animation-delay:0.0s" cx="19" cy="19" r="11" fill="#e10600"/></g><g transform="translate(772,44)"><rect width="38" height="38" rx="10" fill="#0b0b11" stroke="#2c2c3a"/><circle class="l" style="animation-delay:0.5s" cx="19" cy="19" r="11" fill="#e10600"/></g><g transform="translate(818,44)"><rect width="38" height="38" rx="10" fill="#0b0b11" stroke="#2c2c3a"/><circle class="l" style="animation-delay:1.0s" cx="19" cy="19" r="11" fill="#e10600"/></g><g transform="translate(864,44)"><rect width="38" height="38" rx="10" fill="#0b0b11" stroke="#2c2c3a"/><circle class="l" style="animation-delay:1.5s" cx="19" cy="19" r="11" fill="#e10600"/></g><g transform="translate(910,44)"><rect width="38" height="38" rx="10" fill="#0b0b11" stroke="#2c2c3a"/><circle class="l" style="animation-delay:2.0s" cx="19" cy="19" r="11" fill="#e10600"/></g></g>
-<g font-family="'Titillium Web','Helvetica Neue',Helvetica,Arial,sans-serif"><text x="64" y="92" font-size="16" font-weight="700" letter-spacing="3" fill="#ff4b45">CAR #11 · JAKARTA, INDONESIA</text>
-<text x="62" y="158" font-size="54" font-weight="300" fill="#fff">CARTIKA</text>
-<text x="60" y="222" font-size="70" font-weight="900" font-style="italic" fill="#fff">SABRINA</text>
-<text x="64" y="268" font-size="25" font-weight="700" fill="#fff">Front-End Developer</text>
-<text x="64" y="300" font-size="18" fill="#b9b9c6">React, Next.js, Vue and TypeScript,</text>
-<text x="64" y="324" font-size="18" fill="#b9b9c6">with the back end to match.</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
+<title id="t">Cartika Sabrina Khairunisa, Front-End Developer</title><desc id="d">White card with red racing stripes and the number 11.</desc>
+<style>.a,.b,.c{animation:in .9s cubic-bezier(.2,.8,.2,1) both}.b{animation-delay:.12s}.c{animation-delay:.24s}@keyframes in{from{transform:translateX(480px)}to{transform:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="k"><rect width="1000" height="340" rx="24"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="1000" height="340" fill="#fff"/>
+<path d="M700 0H1000V340H513Z" fill="#f6f6f8"/>
+<path class="a" d="M615 226H1075L1050 272H590Z" fill="#e10600"/><path class="b" d="M649 284H1049L1040 300H640Z" fill="#e10600"/><path class="c" d="M703 312H1043L1040 318H700Z" fill="#e10600"/>
+<text x="905" y="206" text-anchor="end" font-family="'Titillium Web','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="200" font-weight="900" font-style="italic" letter-spacing="-10" fill="#15151e">11</text>
+<g font-family="'Titillium Web','Helvetica Neue',Helvetica,Arial,sans-serif"><path class="" d="M65 60H87L78 76H56Z" fill="#e10600"/><text x="98" y="74" font-size="16" font-weight="700" letter-spacing="2.5" fill="#e10600">JAKARTA, INDONESIA</text>
+<text x="54" y="142" font-size="56" font-weight="300" fill="#15151e">CARTIKA</text>
+<text x="52" y="208" font-size="74" font-weight="900" font-style="italic" fill="#15151e">SABRINA</text>
+<text x="56" y="256" font-size="26" font-weight="700" fill="#e10600">Front-End Developer</text>
+<text x="56" y="288" font-size="18" fill="#5d5d6b">React, Next.js, Vue and TypeScript</text></g></g>
+<rect x=".75" y=".75" width="998.5" height="338.5" rx="23.5" fill="none" stroke="#e4e4ea" stroke-width="1.5"/>
 </svg>
